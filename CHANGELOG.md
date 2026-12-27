@@ -6,6 +6,8 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.4.5] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -143,7 +145,8 @@ All notable changes to this integration are documented here. The format follows
   image and runs the store admission checks; Dependabot keeps the npm
   dependencies, the GitHub Actions and the Docker base image up to date.
 
-[Unreleased]: https://github.com/prohand/gladys-veolia/compare/v1.4.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-veolia/compare/v1.4.5...HEAD
+[1.4.5]: https://github.com/prohand/gladys-veolia/compare/v1.4.4...v1.4.5
 [1.4.4]: https://github.com/prohand/gladys-veolia/compare/v1.4.3...v1.4.4
 [1.4.3]: https://github.com/prohand/gladys-veolia/compare/v1.4.2...v1.4.3
 [1.4.2]: https://github.com/prohand/gladys-veolia/compare/v1.4.1...v1.4.2
