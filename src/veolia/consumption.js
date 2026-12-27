@@ -15,6 +15,8 @@
 // days later, so "today" usually has no reading yet.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from '../dateFormatter.js';
+
 export const PERIODS = {
   LAST_DAY: 'last_day',
   CURRENT_MONTH: 'current_month',
@@ -37,7 +39,7 @@ const round3 = (value) => Math.round(value * 1000) / 1000;
 /** 'YYYY-MM-DD' of an instant, in the French time zone the readings use. */
 export function localDate(instant, timeZone = 'Europe/Paris') {
   // en-CA formats as YYYY-MM-DD.
-  return new Intl.DateTimeFormat('en-CA', { timeZone }).format(new Date(instant));
+  return dateFormatter('en-CA', { timeZone }).format(new Date(instant));
 }
 
 /** Whole days between two 'YYYY-MM-DD' dates (b - a). */
